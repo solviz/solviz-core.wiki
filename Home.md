@@ -1,6 +1,6 @@
 Welcome to the solviz wiki!
 
-Thank you for being here reading this. Solviz is a tool intended to help developers. Read the main README on the repository, and to understand the engine behind, read [this](../Algorithm) page.
+Thank you for being here reading this. Solviz is a tool intended to help developers. Read the main README on the repository, and to understand the engine behind, read [this](../wiki/Algorithm) page.
 
 To know more about the story behind solviz, there is an [article telling the story](https://www.techhq.io/8249/blockchain-development-how-i-won-a-consensys-blockchain-grants-hackathon/), feel free to read it.
 
