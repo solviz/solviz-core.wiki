@@ -22,7 +22,7 @@ The reason to have all of this is because we want to consider struct calls a var
 Let's take one result as an example from crypto kitties
 
 ```json
-    {
+{
     "file": "./test/contracts/cryptokitties/KittyAuction.sol",
     "edge": [
         {
